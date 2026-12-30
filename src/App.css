@@ -1,0 +1,8 @@
+/* App-level overrides and custom print styles */
+@media print {
+  header,
+  nav,
+  aside {
+    display: none !important;
+  }
+}
